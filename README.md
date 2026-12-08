@@ -1,12 +1,13 @@
 # LeetCode Solutions
 
-Total Solved: 26
+Total Solved: 27
 
 ## Easy
 
 - Valid Parentheses ([Java](Easy/0020_Valid_Parentheses.java))
 - Best Time to Buy and Sell Stock ([Java](Easy/0121_Best_Time_to_Buy_and_Sell_Stock.java))
 - Happy Number ([Java](Easy/0202_Happy_Number.java))
+- Reverse Linked List ([Java](Easy/0206_Reverse_Linked_List.java))
 - Reverse String ([Java](Easy/0344_Reverse_String.java))
 - Ransom Note ([Java](Easy/0383_Ransom_Note.java))
 - First Unique Character in a String ([Java](Easy/0387_First_Unique_Character_in_a_String.java))
@@ -42,7 +43,7 @@ Total Solved: 26
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 13 |
+| Easy | 14 |
 | Medium | 13 |
 | Hard | 0 |
 
