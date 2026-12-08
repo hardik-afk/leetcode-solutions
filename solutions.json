@@ -336,5 +336,18 @@
     "submissionId": "2179882831",
     "timestamp": "1792776908",
     "path": "Easy/0409_Longest_Palindrome.java"
+  },
+  {
+    "problemId": "206",
+    "problemTitle": "Reverse Linked List",
+    "problemSlug": "reverse-linked-list",
+    "difficulty": "Easy",
+    "language": "Java",
+    "extension": "java",
+    "runtime": "0 ms",
+    "memory": "43.7 MB",
+    "submissionId": "2212578224",
+    "timestamp": "1796751735",
+    "path": "Easy/0206_Reverse_Linked_List.java"
   }
 ]
