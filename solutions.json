@@ -349,5 +349,18 @@
     "submissionId": "2212578224",
     "timestamp": "1796751735",
     "path": "Easy/0206_Reverse_Linked_List.java"
+  },
+  {
+    "problemId": "92",
+    "problemTitle": "Reverse Linked List II",
+    "problemSlug": "reverse-linked-list-ii",
+    "difficulty": "Medium",
+    "language": "Java",
+    "extension": "java",
+    "runtime": "0 ms",
+    "memory": "42.2 MB",
+    "submissionId": "2213420658",
+    "timestamp": "1796840983",
+    "path": "Medium/0092_Reverse_Linked_List_II.java"
   }
 ]
