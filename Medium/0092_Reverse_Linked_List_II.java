@@ -4,7 +4,7 @@
  * Difficulty: Medium
  * Language: Java
  * Runtime: 0 ms
- * Memory: 42.2 MB
+ * Memory: 42.6 MB
  * Synced From: LeetCode
  * Date: 2026-12-10
  */
@@ -13,31 +13,37 @@
 class Solution {
     public ListNode reverseBetween(ListNode head, int left, int right) {
 
-        ListNode dummy = new ListNode(0);
-        dummy.next = head;
-
-        ListNode prev = dummy;
+        ListNode curr = head;
+        ListNode before = null;
+        ListNode prev = null;
 
         // Reach the node just before left
         for (int i = 1; i < left; i++) {
-            prev = prev.next;
+            prev = curr;
+            curr = curr.next;
         }
 
-        ListNode curr = prev.next;
-        ListNode before = null;
+        // Save connections
+        ListNode beforeLeft = prev;
+        ListNode leftNode = curr;
 
-        // Reverse only left to right
-        for (int i = 0; i <= right - left; i++) {
+        // Reverse from left to right
+        for (int i = left; i <= right; i++) {
             ListNode next = curr.next;
             curr.next = before;
             before = curr;
             curr = next;
         }
 
-        // Connect the reversed portion
-        prev.next.next = curr;
-        prev.next = before;
+        // Reconnect the reversed portion
+        if (beforeLeft != null) {
+            beforeLeft.next = before;
+        } else {
+            head = before;
+        }
 
-        return dummy.next;
+        leftNode.next = curr;
+
+        return head;
     }
 }
