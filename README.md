@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 27
+Total Solved: 28
 
 ## Easy
 
@@ -23,6 +23,7 @@ Total Solved: 27
 
 - Merge Intervals ([Java](Medium/0056_Merge_Intervals.java))
 - Insert Interval ([Java](Medium/0057_Insert_Interval.java))
+- Reverse Linked List II ([Java](Medium/0092_Reverse_Linked_List_II.java))
 - Linked List Cycle II ([Java](Medium/0142_Linked_List_Cycle_II.java))
 - Maximum Product Subarray ([Java](Medium/0152_Maximum_Product_Subarray.java))
 - Find the Duplicate Number ([Java](Medium/0287_Find_the_Duplicate_Number.java))
@@ -44,7 +45,7 @@ Total Solved: 27
 | Difficulty | Count |
 |------------|--------|
 | Easy | 14 |
-| Medium | 13 |
+| Medium | 14 |
 | Hard | 0 |
 
 ---
